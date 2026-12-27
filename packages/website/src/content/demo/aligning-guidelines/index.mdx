@@ -1,0 +1,22 @@
+---
+date: '2026-12-20'
+title: 'Aligning guidelines'
+description: 'Snap and align objects with visual guidelines using @fabricjs/aligning-guidelines'
+thumbnail: 'aligning-guidelines.png'
+tags: ['aligning', 'guidelines', 'snapping', 'extensions']
+---
+
+import { CodeEditor } from '../../../components/CodeEditor';
+import code from './code?raw';
+
+`AligningGuidelines` from `@fabricjs/aligning-guidelines` (also re-exported from
+`fabric/extensions`) attaches snap-to-edge and snap-to-center guidelines to any
+`Canvas` instance.
+
+Drag or resize the **rectangle**, **text**, or **image** to see the alignment
+lines and snap points appear as their edges or centers line up with other
+objects.
+
+<CodeEditor code={code} canvasId="aligning-guidelines" client:idle canvasDown>
+  <canvas width="750" height="440" id="aligning-guidelines"></canvas>
+</CodeEditor>
